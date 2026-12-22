@@ -1,5 +1,9 @@
 # WornSecret — guida per Claude Code
 
+Phase: 3 Build
+Track: Web
+Next: evitare che Supabase metta in pausa il progetto (piano gratuito); poi scegliere la prima funzione vera da costruire
+
 Marketplace anonimo italiano per indumenti usati. Live su https://wornsecret.vercel.app
 Proprietario: Francesco (non scrive codice — spiegagli le cose in italiano, in modo semplice).
 Stato: beta, ~6 iscritti reali arrivati col passaparola.
